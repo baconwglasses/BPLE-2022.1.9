@@ -5,6 +5,9 @@
 >[!NOTE]
 >This repository has been deviated slightly, it also contains several bug fixes and improvements without introducing new features. For more-or-less source code of the original BPLE, check out the first commit.
 
+>[!CAUTION]
+>This is a branch of the original [anstropleuton/BPLE-2022.1.9](https://github.com/anstropleuton/BPLE-2022.1.9/) that attempts to clean up the project's codebase and folder structure, mostly untested because I currently do not have Unity for Linux due to many issues with the Editor. Playtesters are VERY appreciated! <3  
+
 ## 2022.1.9
 The base of this repository has been started off with BPLE 2022.1.9, which is a beta version (so called "Technology Version"). For the previous release, check out my [BPLE 2022.1 Decompilation repository](https://github.com/anstropleuton/BPLE).
 
