@@ -32,6 +32,8 @@ This repository maintains changes made to that repository, as well as other chan
 - Build with my custom editor script menu BPLE > Build > All (or for the current build target such as Android) \* \*\*
 - Enjoy :)))
 
+For project structure, asset conventions, and maintenance workflows, see [DEVELOPMENT.md](DEVELOPMENT.md).
+
 >[!TIP]
 >\*: If you want to build directly, you don't need to manually build the bundle.
 >

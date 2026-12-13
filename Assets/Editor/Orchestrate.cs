@@ -260,7 +260,8 @@ public static class Orchestrate
 		if (Directory.Exists(StreamPath))
 		{
 			Directory.Delete(StreamPath, true);
-			File.Delete(StreamPath + ".meta");
+			if (File.Exists(StreamPath + ".meta"))
+				File.Delete(StreamPath + ".meta");
 		}
 
 		BuildTarget target = GetTargetFromPlatform(platform);
